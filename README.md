@@ -11,4 +11,4 @@
 - Artificial Intelligence
 
 ### Connect with Me
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: https://www.linkedin.com/in/kashish-bhandari20
